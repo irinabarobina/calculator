@@ -1,0 +1,10 @@
+-- Логин: student_32
+-- Вариант: 44442
+-- Задание 5. Прочитанные книги
+-- 1 — Руслан и Людмила
+-- 4 — Цыганы
+-- 26 — Бедная Лиза
+
+INSERT INTO book_selection (book_id)
+VALUES (1), (4), (26)
+ON CONFLICT (book_id) DO NOTHING;
